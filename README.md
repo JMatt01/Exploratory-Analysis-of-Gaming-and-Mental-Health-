@@ -1,3 +1,5 @@
+# Exploratory Analysis of Gaming and Mental Health
+
 ## Research Objectives
 
 This project aims to investigate the relationship between gaming behaviour and mental health, with particular attention to the differences between casual and heavy gamers.
